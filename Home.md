@@ -14,7 +14,7 @@ You can access the component by placing an [adapter](https://ocdoc.cil.li/block:
 ## Quick Setup Guide
 
 Connect an [adapter](https://ocdoc.cil.li/block:adapter) to your ICBM component, and use [cables](https://ocdoc.cil.li/block:cable]) to connect it to your [computer case](https://ocdoc.cil.li/block:computer_case).
-Dont forget to also connect power to everything using your favourite power generator mod.
+Don't forget to also connect power to everything using your favourite power generator mod.
 
 ![Example Setup](./assets/example_setup.png)
 
