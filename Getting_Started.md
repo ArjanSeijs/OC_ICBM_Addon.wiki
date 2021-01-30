@@ -42,10 +42,11 @@ end
 
 That is it, you are now ready to write your own programs, happy nuking!
 
-### Navigation
+## Navigation
 
-* [Example Programs](Example_Programs.md)
-* [Radar Documentation](luadocs/Radar.md)
-* [EMP Tower Documentation](luadocs/EMP.md)
-* [Missile Launcher Documentation](luadocs/Missile_Launcher.md)
-* [Cruise Launcher Documentation](luadocs/Cruise_Launcher.md)
+* [Getting Started](Getting_Started)
+* [Example Programs](Example_Programs)
+* [Radar Documentation](Radar)
+* [EMP Tower Documentation](EMP)
+* [Missile Launcher Documentation](Missile_Launcher)
+* [Cruise Launcher Documentation](Cruise_Launcher)
