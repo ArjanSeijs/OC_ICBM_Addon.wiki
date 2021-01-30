@@ -1,12 +1,17 @@
 # Getting Started
 
-If you are not yet familiar with LUA and opencomputers check this guide first: [OC Tutorial: Getting Started](https://ocdoc.cil.li/tutorial:oc1_basic_computer)
+If you are not yet familiar with LUA and Open Computers check this guide first: [OC Tutorial: Getting Started](https://ocdoc.cil.li/tutorial:oc1_basic_computer)
 
+## Setting up
+Connect an [adapter](https://ocdoc.cil.li/block:adapter) to your ICBM component, and use [cables](https://ocdoc.cil.li/block:cable]) to connect it to your [computer case](https://ocdoc.cil.li/block:computer_case).
+Don't forget to also connect power to everything using your favourite power generator mod.
+
+![Example Setup](./assets/example_setup.png)
 ## Accessing components
 
-There are two ways of accesing the components:
+There are two ways of accessing the components:
 
-### Adress
+### Address
 
 You can use the [analyzer](https://ocdoc.cil.li/item:analyzer) to get the address of the components
 
@@ -15,7 +20,7 @@ local component = require("component")
 local proxy = component.proxy("xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx")
 ```
 
-!! Know issue, the address of the missile launcher is not persistent accros world reloads. This is not a issue I can fix on my end!!
+!! Know issue, the address of the missile launcher is not persistent arccos world reloads. This is not a issue I can fix on my end!!
 
 ### Searching
 
