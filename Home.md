@@ -22,7 +22,7 @@ Dont forget to also connect power to everything using your favourite power gener
 
 * [Getting Started](Getting_Started)
 * [Example Programs](Example_Programs)
-* [Radar Documentation](luadocs/Radar)
-* [EMP Tower Documentation](luadocs/EMP)
-* [Missile Launcher Documentation](luadocs/Missile_Launcher)
-* [Cruise Launcher Documentation](luadocs/Cruise_Launcher)
+* [Radar Documentation](Radar)
+* [EMP Tower Documentation](EMP)
+* [Missile Launcher Documentation](Missile_Launcher)
+* [Cruise Launcher Documentation](Cruise_Launcher)
