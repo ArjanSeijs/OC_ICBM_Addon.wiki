@@ -20,7 +20,7 @@ Dont forget to also connect power to everything using your favourite power gener
 
 ## Navigation
 
-* [Getting Started](Getting_Started.md)
+* [Getting Started](Getting_Started)
 * [Example Programs](Example_Programs.md)
 * [Radar Documentation](luadocs/Radar.md)
 * [EMP Tower Documentation](luadocs/EMP.md)
