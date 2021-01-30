@@ -46,4 +46,13 @@ Gets the missile destination location of the cruise launcher
 Returns `true` if the cruise launcher is ready to launch the missile, `false` otherwise.
 
 * ```launcher.launch() : boolean```<br>
-Launches the missile at the location set by `launcher.setTargetPos`. Returns `true` if the launch succeed, `false` otherwise.e.
+Launches the missile at the location set by `launcher.setTargetPos`. Returns `true` if the launch succeed, `false` otherwise.
+
+## Navigation
+
+* [Getting Started](Getting_Started)
+* [Example Programs](Example_Programs)
+* [Radar Documentation](Radar)
+* [EMP Tower Documentation](EMP)
+* [Missile Launcher Documentation](Missile_Launcher)
+* [Cruise Launcher Documentation](Cruise_Launcher)
