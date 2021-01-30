@@ -1,6 +1,6 @@
 # Some example programs
 
-### Accesing the components
+### Accessing the components
 By address
 
 ```lua
@@ -165,7 +165,7 @@ end
 
 </details>
 
-## Simple defense system
+## Simple defence system
 This is a simple system that will send an event when a missile has been detected and then will launch an anti-ballistic missile.
 With this setup the anti ballistic missile will hit about 25% of the targets depending on location where it is fired from.
 
@@ -179,10 +179,10 @@ local comp = require("computer")
 local thread = require("thread")
 local table = require("table")
  
-local adress = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put adress of the radar station here
+local address = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put adress of the radar station here
  
 -- Get the Launcher Component
-local radar = component.proxy(adress)
+local radar = component.proxy(address)
 local detected_missiles = {}
  
 local function contains(uuid, list)
@@ -233,10 +233,10 @@ local serialization = require("serialization")
 local component = require("component")
 local event = require("event")
 
-local adress = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put adress of the missile launcher here
+local address = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put address of the missile launcher here
  
 -- Get the proxy
-local proxy = component.proxy(adresses.missile_launcher)
+local proxy = component.proxy(address)
  
 print("Waiting for incoming missiles")
 while true do
