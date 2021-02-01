@@ -9,7 +9,17 @@ Don't forget to also connect power to everything using your favourite power gene
 ![Example Setup](./assets/example_setup.png)
 ## Accessing components
 
-There are two ways of accessing the components:
+There are three ways of accessing the components:
+
+### By Name
+
+```lua
+local component = require("component")
+local missile_launcher = component.icbm_missile_launcher
+local emp_tower = component.icbm_emp_tower
+local radar_staiton = component.icbm_radar_station
+local cruise_launcher = component.icbm_cruise_launcher
+```
 
 ### Address
 
@@ -20,7 +30,7 @@ local component = require("component")
 local proxy = component.proxy("xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx")
 ```
 
-!! Know issue, the address of the missile launcher is not persistent arccos world reloads. This is not a issue I can fix on my end!!
+!! Know issue, the address of the missile launcher is not persistent arccos world reloads. This is not a issue I can fix on my end, so use one of the other methods instead!!
 
 ### Searching
 
@@ -31,13 +41,13 @@ local component = require("component")
 local proxy = nil
 
 -- Possible values: 
--- "component_missile_launcher", 
--- "component_emp_tower",
--- "component_radar_station", 
--- "component_cruise_launcher"
-local component_name = "component_missile_launcher" 
+-- "icbm_missile_launcher", 
+-- "icbm_emp_tower",
+-- "icbm_radar_station", 
+-- "icbm_cruise_launcher"
+local component_name = "icbm_missile_launcher" 
 
-for k,v in component.list() do
+for k,v in component.list("icbm") do
   local p = component.proxy(k)
   if not (p.isICBM == nil) and p.isICBM(component_name) then
     proxy = p
@@ -45,7 +55,29 @@ for k,v in component.list() do
 end
 ```
 
-That is it, you are now ready to write your own programs, happy nuking!
+## Making a defense system
+
+A simple defense system that waits for a missile to be detected, and then launches your own missile towards it.
+(Be warned, the detected missile will probally be somewhere else before your missile gets there)
+
+```lua
+local component = require("component")
+local radar = component.icbm_radar_station
+local launcher = component.icbm_missile_launcher
+
+while true do
+  local missiles = radar.getMissiles()
+  if len(missiles) > 0 then
+    local missile = missiles[0]
+    launcher.setDetonationHeight(missile.y)
+    launcher.launch(missile.x, missile.z)
+    break
+  end
+  os.sleep(1)
+end
+```
+
+That is it, you are now ready to write your own programs, see the navigation links for documnentation on all the usable methods.
 
 ## Navigation
 

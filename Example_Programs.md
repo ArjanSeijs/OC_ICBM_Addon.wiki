@@ -1,6 +1,17 @@
 # Some example programs
 
-### Accessing the components
+## Accessing the components
+
+By directingly accesing the component by name
+
+```lua
+local component = require("component")
+local missile_launcher = component.icbm_missile_launcher
+local emp_tower = component.icbm_emp_tower
+local radar_staiton = component.icbm_radar_station
+local cruise_launcher = component.icbm_cruise_launcher
+```
+
 By address
 
 ```lua
@@ -14,11 +25,11 @@ local component = require("component")
 local proxy = nil
 
 -- Possible values: 
--- "component_missile_launcher", 
--- "component_emp_tower",
--- "component_radar_station", 
--- "component_cruise_launcher"
-local component_name = "component_missile_launcher" 
+-- "icbm_missile_launcher", 
+-- "icbm_emp_tower",
+-- "icbm_radar_station", 
+-- "icbm_cruise_launcher"
+local component_name = "icbm_missile_launcher" 
 
 for k,v in component.list() do
   local p = component.proxy(k)
@@ -40,10 +51,9 @@ end
 ```lua
 local serialization = require("serialization")
 local component = require("component")
-local adress = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put adress of the launcher here
  
 -- Get the Launcher Component
-local proxy = component.proxy(adress)
+local proxy = component.icbm_missile_launcher
 proxy.setTargetPos(math.random(100) + 320, math.random() + 350)
 proxy.setDetonationHeight(math.random(150))
 proxy.setFrequency(math.random(100))
@@ -59,7 +69,7 @@ print("Lock height is set to:")
 print(proxy.getLockHeight())
  
 print("Missile inaccuaracy is:")
-print(proxy.getInaccuary())
+print(proxy.getInaccuracy())
  
 print("Missile frequency is set to")
 print(proxy.getFrequency())
@@ -80,10 +90,9 @@ end
 ```lua
 local serialization = require("serialization")
 local component = require("component")
-local adress = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put adress of the radar station here
 
 -- Get the proxy
-local proxy = component.proxy(adress)
+local proxy = component.icbm_radar_station
 proxy.setAlarmRange(math.random(100)+400)
 proxy.setSafetyRange(math.random(100)+300)
 proxy.setFrequency(math.random(100))
@@ -113,10 +122,9 @@ print(serialization.serialize(proxy.getIncomingMissiles()))
 ```lua
 local serialization = require("serialization")
 local component = require("component")
-local adress = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put adress of the EMP Tower here
  
 -- Get the proxy
-local proxy = component.proxy(adress)
+local proxy = component.icbm_emp_tower
 proxy.setRadius(math.random(200)+300)
 proxy.setMode(math.random(4)-1)
  
@@ -140,10 +148,10 @@ end
 ```lua
 local serialization = require("serialization")
 local component = require("component")
-local adress = "xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" -- Put adress of the cruise launcher here
        
 -- Get the proxy
-local proxy = component.proxy(adress)
+local proxy = component.icbm_cruise_launcher
+-- Don't forget to change the coordinates
 proxy.setTargetPos(math.random(100) + 320, math.random(20) + 70, math.random(100) + 400)
 proxy.setFrequency(math.random(100))
  
@@ -156,7 +164,7 @@ print(proxy.getFrequency())
 os.sleep(3)
  
 if proxy.canLaunch() then
-  print("Can launch mssile!")
+  print("Can launch missile!")
   print(proxy.launch())
 else
   print("Missile cannot be lanched")
