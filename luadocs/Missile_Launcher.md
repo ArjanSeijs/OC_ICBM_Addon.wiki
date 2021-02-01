@@ -71,6 +71,11 @@ Gets the maximum range of the missile launcher
 * ```launcher.containsMissile() : boolean```<br>
 Returns `true` if a missile is loaded in the missile launcher, `false` otherwise.
 
+* ```launcher.getMissile() : string```<br>
+Returns name of the missile if a missile is loaded in the missile launcher, nil otherwise.<br>
+Possible values are:<br>
+`Conventional_missile, Shrapnel_missile, Incendiary_missile, Debilitation_missile, Chemical_missile, Anvil_missile, Repulsive_missile, Attractive_missile, Fragmentation_missile, Contagious_missile, Sonic_missile, Breaching_missile, Thermobaric_missile, Nuclear_missile, EMP_missile, Exothermic_missile, Endothermic_missile, Anti-Gravitational_missile, Ender_missile, Hypersonic_missile, Antimatter_missile, Red_Matter_missile`
+
 * ```launcher.launch() : boolean```<br>
 Launches the missile at the location set by `launcher.setTargetPos`. Returns `true` if the launch succeed, `false` otherwise.
 
